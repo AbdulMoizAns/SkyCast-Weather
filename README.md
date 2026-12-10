@@ -1,6 +1,6 @@
 <div align="center">
 
-# â›… SkyCast Weather â€” Glassmorphism Weather & AQI Dashboard
+# ⛅ SkyCast Weather — Glassmorphism Weather & AQI Dashboard
 
 **A modern, responsive weather forecast & air quality (AQI) web application built with React 19, TypeScript, Tailwind CSS v4, and Open-Meteo APIs.**
 
@@ -14,18 +14,18 @@
 
 ---
 
-> ðŸ“¸ *Tip: Add a real screenshot at `assets/preview.png` and link it here (`![SkyCast Weather Preview](assets/preview.png)`) â€” avoid external placeholder URLs.*
+> 📸 *Tip: Add a real screenshot at `assets/preview.png` and link it here (`![SkyCast Weather Preview](assets/preview.png)`) — avoid external placeholder URLs.*
 
-## âœ¨ Features
+## ✨ Features
 
 - **Real-Time Weather & Telemetry:** Live temperature, feels-like, humidity, wind speed, visibility, UV index, atmospheric pressure, and rainfall.
 - **Air Quality Index (AQI) Tracking:** Instant environmental & pollutant readings alongside weather data.
 - **5-Day Forecast:** Clean daily and hourly weather outlook.
 - **Geolocation & Global Search:** One-click current location lookup via Open-Meteo Geocoding & OpenStreetMap Nominatim.
 - **Smart Daily Insights:** Context-aware weather recommendations.
-- **Glassmorphism UI & Unit Toggle:** Instant switching between Celsius (`Â°C`) and Fahrenheit (`Â°F`).
+- **Glassmorphism UI & Unit Toggle:** Instant switching between Celsius (`°C`) and Fahrenheit (`°F`).
 
-## ðŸ› ï¸ Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 | :--- | :--- |
@@ -35,4 +35,4 @@
 | **Build Tool** | Vite |
 | **Weather & Geo APIs** | [Open-Meteo Forecast API](https://open-meteo.com/), Open-Meteo Geocoding, OpenStreetMap Nominatim |
 
-## ðŸš€ Getting Started
+## 🚀 Getting Started
