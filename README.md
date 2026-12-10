@@ -1,70 +1,38 @@
-# SkyCast Weather Dashboard
+<div align="center">
 
-A modern, responsive weather dashboard featuring a stunning glassmorphism "Immersive UI". Built with React, TypeScript, Tailwind CSS, and the Open-Meteo API, it provides real-time weather updates, geolocation support, and a 5-day forecast.
+# â›… SkyCast Weather â€” Glassmorphism Weather & AQI Dashboard
 
-![SkyCast Weather Dashboard Preview](https://via.placeholder.com/1024x768.png?text=SkyCast+Weather+Dashboard)
+**A modern, responsive weather forecast & air quality (AQI) web application built with React 19, TypeScript, Tailwind CSS v4, and Open-Meteo APIs.**
 
-## ✨ Features
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Open-Meteo](https://img.shields.io/badge/API-Open--Meteo-FF7A00?style=for-the-badge)](https://open-meteo.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-- **Real-Time Weather:** Get current temperature, weather conditions, and detailed metrics (humidity, wind speed, visibility, UV index, pressure, and rainfall).
-- **5-Day Forecast:** Plan ahead with a clear and concise 5-day weather outlook.
-- **Geolocation Support:** Automatically fetch weather data for your current location with a single click.
-- **Smart Insights:** Actionable daily advice based on current weather conditions (e.g., "It's raining. Don't forget an umbrella!").
-- **Immersive UI:** A polished, modern glassmorphism aesthetic with atmospheric background gradients and fluid layouts.
-- **Unit Toggling:** Switch seamlessly between Celsius (°C) and Fahrenheit (°F).
-- **Responsive Design:** Optimized for both desktop and mobile viewing.
+</div>
 
-## 🛠️ Tech Stack
+---
 
-- **Framework:** React 19 (Functional Components & Hooks)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS (v4)
-- **Icons:** Lucide React
-- **Build Tool:** Vite
-- **Weather APIs:** 
-  - [Open-Meteo Forecast API](https://open-meteo.com/) (No API key required)
-  - [Open-Meteo Geocoding API](https://open-meteo.com/)
-  - OpenStreetMap Nominatim (for reverse geocoding)
+> ðŸ“¸ *Tip: Add a real screenshot at `assets/preview.png` and link it here (`![SkyCast Weather Preview](assets/preview.png)`) â€” avoid external placeholder URLs.*
 
-## 🚀 Getting Started
+## âœ¨ Features
 
-### Prerequisites
-- Node.js (v18 or higher recommended)
-- npm or yarn
+- **Real-Time Weather & Telemetry:** Live temperature, feels-like, humidity, wind speed, visibility, UV index, atmospheric pressure, and rainfall.
+- **Air Quality Index (AQI) Tracking:** Instant environmental & pollutant readings alongside weather data.
+- **5-Day Forecast:** Clean daily and hourly weather outlook.
+- **Geolocation & Global Search:** One-click current location lookup via Open-Meteo Geocoding & OpenStreetMap Nominatim.
+- **Smart Daily Insights:** Context-aware weather recommendations.
+- **Glassmorphism UI & Unit Toggle:** Instant switching between Celsius (`Â°C`) and Fahrenheit (`Â°F`).
 
-### Installation & Setup
+## ðŸ› ï¸ Tech Stack
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/AbdulMoizAns/skycast-weather-dashboard.git
-   cd skycast-weather-dashboard
-   ```
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | React 19 (Hooks & Functional Components) |
+| **Language** | TypeScript |
+| **Styling** | Tailwind CSS v4, Lucide React Icons |
+| **Build Tool** | Vite |
+| **Weather & Geo APIs** | [Open-Meteo Forecast API](https://open-meteo.com/), Open-Meteo Geocoding, OpenStreetMap Nominatim |
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser:**
-   Navigate to `http://localhost:3000` to view the application.
-
-## 📦 Project Structure
-
-```text
-src/
-├── components/       # Reusable UI components (SearchBar, CurrentWeather, etc.)
-├── hooks/            # Custom React hooks (useWeather)
-├── types/            # TypeScript interfaces and types
-├── App.tsx           # Main application layout and logic
-├── index.css         # Global styles and Tailwind configuration
-└── main.tsx          # Application entry point
-```
-
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
+## ðŸš€ Getting Started
